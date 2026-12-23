@@ -1,4 +1,4 @@
-# Module5 (Code and output available under assignment5_1_starter/prompt.ipynb)
+# Module5 (Code and output available for viewing under assignment5_1_starter/prompt.ipynb)
 
 <img width="987" height="1041" alt="Screenshot 2026-12-21 at 8 22 13 PM" src="https://github.com/user-attachments/assets/b8758453-c30d-4e1e-b5f2-98b24fdbf831" />
 
