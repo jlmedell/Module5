@@ -2,14 +2,21 @@
 
 <img width="987" height="1041" alt="Screenshot 2026-12-21 at 8 22 13 PM" src="https://github.com/user-attachments/assets/b8758453-c30d-4e1e-b5f2-98b24fdbf831" />
 
+
 For my primary area of focus on the independent portion of this assignment, I selected the coffee house coupon group, and analyzed several different variables such as age, passengers, income and frequency of visits to determine any common pattern occurring between those who accepted vs. rejected the coupons. The images above highlight the majority of my findings.
 
 Overall acceptance rate for coffee house coupons: 49.92 %
+
 Acceptance rate for people who go to coffee houses often: 66.02 %
+
 Acceptance rate for people who go to coffee houses less frequently: 35.0 %
+
 Acceptance rate for customers under 30: 53.43 %
+
 Acceptance rate for customers 30 or older: 46.81 %
+
 Acceptance rate when traveling with friends: 59.69 %
+
 Acceptance rate with other passengers: 45.59 %
 
 As I expected, customers who frequented coffee shops more often were unsurprisingly more open to the coupons. This was the largest discrepancy I found, with nearly two-thirds of frequent visitors accepting the coupon and barely over a third of infrequent visitors. There was significant difference in the rate of coupon acceptance based on age and passengers as well, but not quite as substantial. Income also had much less impact on coupon acceptance rate than anticipated.
